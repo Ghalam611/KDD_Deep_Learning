@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Connection Attack Detector</title>
+  <link rel="stylesheet" href="/static/style.css" />
+</head>
+<body>
+  <div class="bg"></div>
+
+  <main class="box">
+    <h1 class="title">Connection Attack Detector</h1>
+
+    <div class="panel">
+      <label class="label">Select The Network Connection :</label>
+      <select id="sampleSelect" class="select">
+        <option value="">Loading..</option>
+      </select>
+
+      <button id="predictBtn" class="btn" disabled>Predict</button>
+    </div>
+
+    <div id="result" class="result hidden"></div>
+  </main>
+
+  <script src="/static/script.js" defer></script>
+</body>
+</html>
